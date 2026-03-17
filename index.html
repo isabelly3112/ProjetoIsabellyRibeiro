@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Loja Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1> Gestão de Loja</h1>
+
+        <div class="card">
+            <h3>Novo Produto</h3>
+            <div class="grid-form">
+                <input type="text" id="nome" placeholder="Nome do Produto">
+                <select id="categoria">
+                    <option value="">Categoria</option>
+                    <option value="Eletrônicos">Eletrônicos</option>
+                    <option value="Alimentos">Alimentos</option>
+                    <option value="Higiene">Higiene</option>
+                </select>
+                <input type="number" id="preco" placeholder="Preço (R$)">
+                <input type="number" id="estoque" placeholder="Qtd. Estoque">
+            </div>
+            <textarea id="descricao" placeholder="Descrição do produto"></textarea>
+            <button onclick="adicionarProduto()" class="btn-sucesso">Cadastrar Item</button>
+        </div>
+
+        <div class="busca-container">
+            <input type="text" id="inputBusca" placeholder=" Buscar por nome..." onkeyup="buscarProdutos()">
+        </div>
+
+        <ul id="lista-produtos"></ul>
+
+        <div class="painel-total">
+            <strong>Valor Total do Estoque: </strong>
+            <span id="valor-total">R$ 0,00</span>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
